@@ -6,7 +6,7 @@
 
 Walking away from an unlocked workstation leaves a window of access before the idle timer expires. The prototype watches a Bluetooth Low Energy device and requests a system lock when the signal stays weak beyond a configurable delay.
 
-**Team** · Igor Komar, Kacper Noweta, Bartosz Preus and Wiktor Sinkiewicz. The [event website](https://github.com/0xKomar/stronabrelock) shows the original setup. The [later version](https://github.com/0xKomar/brelok) adds motion data.
+**Team** · Igor Komar, Kacper Noweta, Bartosz Preus and Wiktor Sinkiewicz. The [event website](https://github.com/0xKomar/brelock-website) shows the original setup. The [later version](https://github.com/0xKomar/brelock-esp32) adds motion data.
 
 ## Try it locally
 
